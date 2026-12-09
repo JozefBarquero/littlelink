@@ -7,9 +7,11 @@
 
 /* Brand Button Base Styles
 –––––––––––––––––––––––––––––––––––––––––––––––––– */
-/* Only include brand-specific button styling here.
-   The color/background/border plumbing lives in style.css. */
+/* Only include brand-specific button styling here */
 .button,button {
+  color:var(--button-text,#000000);
+  background-color:var(--button-background,transparent);
+	border:var(--button-border,none);
 	transition:filter 0.2s ease,transform 0.2s ease;
 }
 
@@ -41,6 +43,12 @@
 	--button-text:#000000;
 	--button-background:#FFFFFF;
 	--button-border:1px solid #212121;
+}
+
+/* Wattpad */
+.button-wattpad {
+    --button-text: #ffffff;
+    --button-background: #ff500a;
 }
 
 /* Amazon Music */
@@ -289,6 +297,13 @@
 .button-kickstarter {
 	--button-text:#ffffff;
 	--button-background:#05ce78;
+}
+
+/* Kit */
+.button-kit {
+	--button-text:#ffffff;
+	--button-background:#000000;
+	--button-border:1px solid #FFFFFF;
 }
 
 /* Ko-fi */
@@ -610,23 +625,10 @@
 	--button-border:1px solid #FFFFFF;
 }
 
-/* YouTube Music */
-.button-yt-music {
-	--button-text:#ffffff;
-	--button-background:#282828;
-	--button-border:1px solid #FFFFFF;
-}
-
 /* YouTube Alt */
 .button-yt-alt {
 	--button-text:#ffffff;
 	--button-background:#FF0000;
-}
-
-/* Zelle */
-.button-zelle {
-	--button-text:#ffffff;
-	--button-background:#6D1ED4;
 }
 
 /* Zoom */

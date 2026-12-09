@@ -7,24 +7,20 @@
   - theme-dark: Forces dark theme
 -->
 
-<html class="theme-auto" lang="en"> <!-- Update `class="theme-auto"` with your preference -->
+<html class="theme-dark" lang="es">
 
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- Page Title - Change this to your name/brand (50-60 characters recommended) -->
-    <title>Privacy Policy | LittleLink</title>
-    <link rel="icon" type="image/png" href="images/avatar.png"> <!-- Update this with your own favicon -->
+    <!-- Título de la página -->
+    <title>Política de Privacidad | Blunnix</title>
+    <link rel="icon" type="image/x-icon" href="images/avatar.png"> 
 
 
-    <!-- Meta Description - Write a description (150-160 characters recommended) -->
-    <meta name="description" content="Privacy policy and data collection information for LittleLink">
-    <meta name="robots" content="noindex"> <!-- Since this is a utility page -->
-
-    <!-- Browser UI Color - Matches the default light/dark theme backgrounds -->
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#121212" media="(prefers-color-scheme: dark)">
+    <!-- Meta Descripción -->
+    <meta name="description" content="Política de privacidad y resumen de datos para los enlaces personales de Blunnix.">
+    <meta name="robots" content="noindex">
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="css/reset.css">
@@ -34,54 +30,52 @@
   </head>
 
   <body>
-    <main class="container-left">
+    <div class="container-left" role="main">
       <div class="column">
-        <nav>
-          <a href="index.html" aria-label="Back to homepage">← Back to main page</a>
+        <nav role="navigation">
+          <a href="index.html" aria-label="Volver a la página principal">← Volver al inicio</a>
         </nav>
 
-        <h1>Privacy Overview</h1>
+        <h1>Privacidad y Datos</h1>
+        <p>Este sitio web es un portafolio personal estático. No recopila, almacena ni procesa datos personales de los visitantes directamente de forma activa.</p>
 
         <section aria-labelledby="analytics-heading">
-          <h2 id="analytics-heading">Analytics</h2>
-          <p>The services contained in this section enable the Owner to monitor and analyze web traffic and can be used to keep track of User behavior.</p>
+          <h2 id="analytics-heading">Analíticas</h2>
+          <p>Se pueden utilizar servicios de terceros para monitorear y analizar el tráfico web de forma anónima para entender el rendimiento del sitio.</p>
 
-          <h3>Example LLC</h3>
+          <h3>Cloudflare Web Analytics</h3>
           <ul role="list">
-            <li>Personal Data: various types of Data as specified in the privacy policy of the service</li>
-            <li><a href="https://example.com/privacy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+            <li>Datos personales: Datos de uso, país de origen, tipo de navegador (recopilados de forma anónima y sin rastrear cookies personales).</li>
+            <li><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Política de Privacidad de Cloudflare</a></li>
           </ul>
         </section>
 
         <section aria-labelledby="external-content-heading">
-          <h2 id="external-content-heading">External Content</h2>
-          <p>This type of service allows you to view content hosted on external platforms directly from the pages of this website and interact with them.</p>
-          <p>This type of service might still collect web traffic data for the pages where the service is installed, even when Users do not use it.</p>
+          <h2 id="external-content-heading">Contenido Externo</h2>
+          <p>Este sitio incluye enlaces a plataformas externas (como GitHub, X, Bluesky, Instagram, Wattpad, Itch.io). Al hacer clic en ellos, esas plataformas pueden recopilar sus propios datos según sus respectivas políticas.</p>
 
-          <h3>Example LLC</h3>
+          <h3>Redes Sociales y Plataformas</h3>
           <ul role="list">
-            <li>Personal Data: Usage Data; various types of Data as specified in the privacy policy of the service</li>
-            <li><a href="https://example.com/privacy/" target="_blank" rel="noopener">Privacy Policy</a></li>
+            <li>Datos personales: Datos de navegación de acuerdo con las políticas de privacidad de cada servicio externo enlazado.</li>
           </ul>
         </section>
 
         <section aria-labelledby="hosting-heading">
-          <h2 id="hosting-heading">Hosting and Infrastructure</h2>
-          <p>This type of service has the purpose of hosting Data and files that enable this website to exist.</p>
-          <p>Some services among those listed below, if any, may work through geographically distributed servers, making it difficult to determine the actual location where the Personal Data are stored.</p>
+          <h2 id="hosting-heading">Alojamiento e Infraestructura</h2>
+          <p>Este sitio web está auto-alojado de forma privada y utiliza servicios de red de terceros para mejorar la seguridad, velocidad y disponibilidad global.</p>
 
-          <h3>Example LLC</h3>
+          <h3>Cloudflare</h3>
           <ul role="list">
-            <li>Personal Data: various types of Data as specified in the privacy policy of the service</li>
-            <li><a href="https://example.com/privacy" target="_blank" rel="noopener">Privacy Policy</a></li>
+            <li>Datos personales: Direcciones IP temporales para mitigación de ataques DDoS y registros logs de seguridad del servidor.</li>
+            <li><a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Política de Privacidad de Cloudflare</a></li>
           </ul>
         </section>
 
         <footer>
-          <p>Build your own by forking <a href="https://littlelink.io" target="_blank" rel="noopener">LittleLink.</a></p>
+          <p><a href="index.html">Volver al inicio</a> | Powered by <a href="https://littlelink.io" target="_blank" rel="noopener">LittleLink</a></p>
         </footer>
       </div>
-    </main>
+    </div>
 
   </body>
 
